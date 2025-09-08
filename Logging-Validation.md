@@ -14,8 +14,8 @@ Logging should be disabled in production by default.
 
 ## Severity
 
-WARNING: If Enabled==True 
-INFO: If Enabled==False
+* WARNING: If Enabled==True 
+* INFO: If Enabled==False
 
 ## Status
 
