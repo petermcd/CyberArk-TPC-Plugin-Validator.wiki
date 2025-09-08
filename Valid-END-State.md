@@ -10,7 +10,7 @@ Failure to reach an END state means the plugin has no success endpoints.
 
 ## Severity
 
-CRITICAL
+* CRITICAL
 
 ## Status
 
