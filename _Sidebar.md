@@ -1,0 +1,15 @@
+Rules
+
+* [Valid INIT State](https://github.com/petermcd/CyberArk-TPC-Plugin-Validator/wiki/Valid-INIT-State)
+* [Valid END State](https://github.com/petermcd/CyberArk-TPC-Plugin-Validator/wiki/Valid-END-State)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
+* [text](url)
