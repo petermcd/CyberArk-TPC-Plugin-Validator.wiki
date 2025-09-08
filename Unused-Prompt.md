@@ -10,7 +10,7 @@ This could identify that an expected condition has not been catered for in the p
 
 ## Severity
 
-WARNING
+* WARNING
 
 ## Status
 
