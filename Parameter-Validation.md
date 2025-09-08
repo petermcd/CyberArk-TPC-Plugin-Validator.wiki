@@ -12,6 +12,11 @@ Having validation helps ensure that a parameter exists when expected.
 
 * Enabled: Default(True)
 
+## Severity
+
+WARNING - If Enabled==True
+INFO - If Enabled==False
+
 ## Status
 
 To be implemented
