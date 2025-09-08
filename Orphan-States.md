@@ -8,6 +8,10 @@ This check is intended to identify states that do not have a valid progression t
 
 If such a state is reached, it will cause the plugin to fail.
 
+## Severity
+
+CRITICAL
+
 ## Status
 
 To be implemented
