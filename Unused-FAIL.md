@@ -10,7 +10,7 @@ This could identify that an expected failure has not been catered for in the pro
 
 ## Severity
 
-WARNING
+* WARNING
 
 ## Status
 
