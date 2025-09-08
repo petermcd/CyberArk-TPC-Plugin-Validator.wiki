@@ -14,7 +14,7 @@ Using incorrect properties will result in the plugin not functioning as expected
 
 ## Severity
 
-CRITICAL
+* CRITICAL
 
 ## Status
 
