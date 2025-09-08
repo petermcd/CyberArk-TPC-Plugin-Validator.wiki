@@ -14,8 +14,8 @@ Having validation helps ensure that a parameter exists when expected.
 
 ## Severity
 
-WARNING - If Enabled==True
-INFO - If Enabled==False
+* WARNING: If Enabled==True
+* INFO: If Enabled==False
 
 ## Status
 
