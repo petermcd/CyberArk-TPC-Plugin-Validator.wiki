@@ -10,7 +10,7 @@ If a state is missing from the process file the plugin will fail to run.
 
 ## Severity
 
-CRITICAL
+* CRITICAL
 
 ## Status
 
