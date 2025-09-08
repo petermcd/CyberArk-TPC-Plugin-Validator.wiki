@@ -1,15 +1,26 @@
-Rules
+[[Home|Home]]
 
-* [Valid INIT State](https://github.com/petermcd/CyberArk-TPC-Plugin-Validator/wiki/Valid-INIT-State)
-* [Valid END State](https://github.com/petermcd/CyberArk-TPC-Plugin-Validator/wiki/Valid-END-State)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
-* [text](url)
+## Rules
+
+### States
+
+* [[Valid INIT State|Valid-INIT-State]]
+* [[Valid END State|Valid-END-State]]
+* [[Valid State|Valid-State]]
+* [[Orphan States|Orphan-States]]
+* [[Floating State|Floating-State]]
+* [[Unused FAIL|Unused-FAIL]]
+
+### Prompts
+
+* [[Unused Prompt|Unused-Prompt]]
+
+### Parameters And Properties
+
+* [[Variable Validation|Variable-Validation]]
+* [[Property Validation|Property-Validation]]
+* [[Parameter Validation|Parameter-Validation]]
+
+### Settings
+
+* [[Logging Validation|Logging-Validation]]
