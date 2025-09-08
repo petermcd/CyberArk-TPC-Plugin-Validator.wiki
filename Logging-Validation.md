@@ -12,6 +12,11 @@ Logging should be disabled in production by default.
 
 * Enabled: Default(True)
 
+## Severity
+
+WARNING: If Enabled==True 
+INFO: If Enabled==False
+
 ## Status
 
 To be implemented
