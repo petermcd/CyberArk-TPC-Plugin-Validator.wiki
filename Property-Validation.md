@@ -12,6 +12,10 @@ Using incorrect properties will result in the plugin not functioning as expected
 
 * Extra: Extra properties that will be considered valid
 
+## Severity
+
+CRITICAL
+
 ## Status
 
 To be implemented
