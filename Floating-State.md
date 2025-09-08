@@ -10,7 +10,7 @@ A floating state cannot be reached, therefore, is extraneous to the plugin and p
 
 ## Severity
 
-WARNING
+* WARNING
 
 ## Status
 
