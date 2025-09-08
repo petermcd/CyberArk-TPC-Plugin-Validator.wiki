@@ -24,3 +24,7 @@
 ### Settings
 
 * [[Logging Validation|Logging-Validation]]
+
+## Misc
+
+* [[Severity Levels|Severity-Levels]]
