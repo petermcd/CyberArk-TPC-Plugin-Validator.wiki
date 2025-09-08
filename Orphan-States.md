@@ -10,7 +10,7 @@ If such a state is reached, it will cause the plugin to fail.
 
 ## Severity
 
-CRITICAL
+* CRITICAL
 
 ## Status
 
