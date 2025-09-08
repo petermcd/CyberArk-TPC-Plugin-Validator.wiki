@@ -10,7 +10,7 @@ Failure to populate a variable at the appropriate time will cause a plugin/proce
 
 ## Severity
 
-CRITICAL
+* CRITICAL
 
 ## Status
 
