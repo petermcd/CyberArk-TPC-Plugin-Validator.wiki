@@ -35,6 +35,14 @@ Check to identify if a "Debug Information" section exists.
 
 INFO - On no "Debug Information" section in the process file.
 
+## LoggingSettingNameCaseViolation
+
+Check to identify if a setting name is in the correct case.
+
+### Severity Level
+
+WARNING - On a setting name in an incorrect case.
+
 ## LoggingSettingNameViolation
 
 Check to identify if an invalid setting has been set.
