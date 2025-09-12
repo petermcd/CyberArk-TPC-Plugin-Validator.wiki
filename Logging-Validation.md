@@ -27,6 +27,14 @@ Check to identify if logging is enabled.
 CRITICAL (Default) - On logging option being enabled.
 INFO - On logging option being enabled but the check disabled.
 
+## LoggingNoSection
+
+Check to identify if a "Debug Information" section exists.
+
+### Severity Level
+
+INFO - On no "Debug Information" section in the process file.
+
 ## LoggingSettingNameViolation
 
 Check to identify if an invalid setting has been set.
