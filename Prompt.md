@@ -6,6 +6,14 @@ Check to ensure only valid tokens are found outwith condition section of the pro
 
 WARNING - On a token being found outwith a valid section.
 
+# PromptsDuplicateConditionViolation
+
+Check to ensure only 1 condition exists with the same name.
+
+### Severity Level
+
+WARNING - On finding a condition with the same name more than once.
+
 # PromptsInvalidSectionViolation
 
 Check to ensure only valid sections exist in the prompt file.
@@ -14,7 +22,7 @@ Check to ensure only valid sections exist in the prompt file.
 
 WARNING - On an invalid section being found.
 
-# PromptsNoConditionSection
+# PromptsNoConditionSectionViolation
 
 Check to identify if the condition section exists.
 
