@@ -40,6 +40,14 @@ Check to identify if an invalid setting has been set.
 
 WARNING - On a setting existing with an invalid name.
 
+## LoggingTokenViolation
+
+Check to ensure only valid token types are found in the "Debug Information" section.
+
+### Severity Level
+
+WARNING - On an unexpected token type being found in "Debug Information".
+
 ## LoggingValueCaseViolation
 
 Check to identify if the value assigned to a setting has the wrong casing.
