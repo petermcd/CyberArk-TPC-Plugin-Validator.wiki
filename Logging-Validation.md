@@ -10,7 +10,7 @@ Logging should be disabled in production by default.
 
 ## Configuration
 
-* Enabled: Default(True)
+* enabled: Default(True)
 
 ## Status
 
