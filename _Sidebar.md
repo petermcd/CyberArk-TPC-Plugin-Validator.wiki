@@ -13,7 +13,7 @@
 
 ### Prompts
 
-* [[Unused Prompt|Unused-Prompt]]
+* [[Prompt|Prompt]]
 
 ### Parameters And Properties
 
