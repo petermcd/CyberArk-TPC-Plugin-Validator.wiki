@@ -1,3 +1,11 @@
+# PromptsConditionCaseMismatchViolation
+
+Check to ensure conditions are declared in the same case as they are used.
+
+### Severity Level
+
+WARNING - On a condition name declaration mismatching usage.
+
 # PromptsDefaultContentViolation
 
 Check to ensure only valid tokens are found outwith condition section of the prompt file.
