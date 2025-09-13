@@ -20,16 +20,51 @@ Using incorrect properties will result in the plugin not functioning as expected
 
 Implemented
 
-## LoggingValueViolation
+## ParametersDuplicateParametersViolation
 
-Check to identify if an invalid value has been assigned to a setting.
+Check to identify if a property has been assigned more than once.
 
 ### Severity Level
 
-WARNING - On an blank value being assigned
-CRITICAL - On an invalid setting being assigned
+WARNING - On finding a property assigned more than once.
 
+## ParametersMaxInvalidValueViolation
 
+Check to identify if SendHumanMax has an invalid value.
+
+### Severity Level
+
+CRITICAL - On SendHumanMax having an invalid value
+
+## ParametersMaxLessThanZeroViolation
+
+Check to identify if SendHumanMax is less than 0
+
+### Severity Level
+
+## ParametersMinGreaterThanMaxViolation
+
+Check to identify if SendHumanMin is greater than SendHumanMax
+
+### Severity Level
+
+CRITICAL - On SendHumanMin being greater than SendHumanMax
+
+## ParametersMinInvalidValueViolation
+
+Check to identify if SendHumanMin has an invalid value.
+
+### Severity Level
+
+CRITICAL - On SendHumanMin having an invalid value
+
+## ParametersMinLessThanZeroViolation
+
+Check to identify if SendHumanMin is less than 0
+
+### Severity Level
+
+CRITICAL - On SendHumanMin being less than 0
 
 ## ParametersNoParametersSectionViolation
 
@@ -46,35 +81,3 @@ Check to identify if an invalid token is present in the parameters section.
 ### Severity Level
 
 WARNING - On an invalid token type being found
-
-## ParametersDuplicateParametersViolation
-
-Check to identify if a property has been assigned more than once.
-
-### Severity Level
-
-WARNING - On finding a property assigned more than once.
-
-## ParameterMinGreaterThanMaxViolation
-
-Check to identify if SendHumanMin is greater than SendHumanMax
-
-### Severity Level
-
-CRITICAL - On SendHumanMin being greater than SendHumanMax
-
-## ParameterMinLessThanZeroViolation
-
-Check to identify if SendHumanMin is less than 0
-
-### Severity Level
-
-CRITICAL - On SendHumanMin being less than 0
-
-## ParameterMinLessThanZeroViolation
-
-Check to identify if SendHumanMax is less than 0
-
-### Severity Level
-
-CRITICAL - On SendHumanMax being less than 0
