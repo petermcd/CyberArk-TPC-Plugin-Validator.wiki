@@ -8,14 +8,6 @@ This check is intended to ensure that parameters have appropriate validation.
 
 Having validation helps ensure that a parameter exists when expected.
 
-## Configuration
-
-* Enabled: Default(True)
-
-## Severity
-
-* WARNING: If Enabled==True
-
 ## Status
 
 Implemented
