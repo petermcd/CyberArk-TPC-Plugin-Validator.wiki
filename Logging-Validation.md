@@ -73,4 +73,5 @@ Check to identify if an invalid value has been assigned to a setting.
 
 ### Severity Level
 
-WARNING - On an invalid setting being assigned
+WARNING - On an blank value being assigned
+CRITICAL - On an invalid setting being assigned
