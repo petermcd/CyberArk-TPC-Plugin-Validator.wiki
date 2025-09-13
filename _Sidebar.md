@@ -19,7 +19,7 @@
 
 * [[Variable Validation|Variable-Validation]]
 * [[Property Validation|Property-Validation]]
-* [[Parameter Validation|Parameter-Validation]]
+* [[CPM Parameter Validation|CPM-Parameter-Validation]]
 
 ### Settings
 
